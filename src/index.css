@@ -1,7 +1,5 @@
 @import "tailwindcss";
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
@@ -13,4 +11,8 @@ html,body {
 body {
   background-color: black;
   color: white;
+}
+
+#taskList::-webkit-scrollbar{
+  display: none;
 }
