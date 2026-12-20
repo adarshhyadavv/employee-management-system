@@ -1,13 +1,13 @@
 import React, { useState } from 'react'
 
-const Login = () => {
+const Login = ({handleLogin}) => {
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
 
   const submitHandler = (evt) => {
     evt.preventDefault();
-    console.log("email is:", email ,"&", "password is:", password);
+    handleLogin(email,password);
     setEmail("");
     setPassword("");
   }
@@ -37,7 +37,7 @@ const Login = () => {
           }}
           className='mt-3 outline-none border-2 border-emerald-600 rounded-full py-3 px-5 text-xl placeholder:text-gray-400' type="password" placeholder='Enter password'
           />
-          <button className='mt-5 outline-none border-none bg-emerald-600 rounded-full py-3 px-5 text-xl'>Log in</button>
+          <button className='mt-5 outline-none border-none bg-emerald-600 hover:bg-emerald-800 cursor-pointer active:scale-95 rounded-full py-3 px-5 text-xl'>Log in</button>
         </form>
       </div>
     </div>
