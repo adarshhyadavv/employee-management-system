@@ -1,16 +1,69 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A task management web app built with React. An admin creates tasks and assigns them to employees, and each employee tracks their tasks from a personal dashboard.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Login**
+- Email and password login
+- Log out from either dashboard
 
-## React Compiler
+**Admin dashboard**
+- Create a task with a title, date, assignee, category and description
+- View each employee's new, active, completed and failed task counts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Employee dashboard**
+- Summary cards for new, completed, active and failed tasks
+- Task cards showing category, date, title and description
+- Mark a task as completed or failed
 
-## Expanding the ESLint configuration
+## Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Login
+![Login page](screenshots/login.png)
+
+### Admin Dashboard
+![Admin dashboard](screenshots/admin-dashboard.png)
+
+### Employee Dashboard
+![Employee dashboard](screenshots/employee-dashboard.png)
+
+## Tech Stack
+
+- React
+- Tailwind CSS
+- Context API for shared state
+- localStorage for data persistence
+
+## Getting Started
+
+### Prerequisites
+- Node.js and npm
+
+### Installation
+
+```bash
+git clone https://github.com/<your-username>/employee-management-system.git
+cd employee-management-system
+npm install
+npm run dev
+```
+
+Open the local URL shown in the terminal.
+
+## Usage
+
+1. Log in as an admin to create and assign tasks.
+2. Log in as an employee to view your tasks and update their status.
+
+## Future Improvements
+
+- Backend and database support
+- Secure authentication
+- Edit and delete tasks
+- Search and filter tasks
+- Responsive layout for smaller screens
+
+## Author
+
+Adarsh
